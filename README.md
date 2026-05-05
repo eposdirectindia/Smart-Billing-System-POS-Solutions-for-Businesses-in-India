@@ -1,2 +1,2 @@
-# Smart-Billing-System-POS-Solutions-for-Businesses-in-India
+# EPOS-Direct -India
 Modern businesses require efficient tools to manage billing, sales, and inventory seamlessly. A powerful billing system combined with a reliable POS system helps streamline operations and reduce manual errors. With integrated billing software and point of sale machines, businesses can handle transactions quickly while tracking real-time performance. These solutions support retail stores, restaurants, and service businesses by improving accuracy, enhancing customer experience, and enabling better decision-making through data-driven insights.
